@@ -1,11 +1,18 @@
 # snaprag
+
 ![snaprag](https://raw.githubusercontent.com/Dipanshu3108/snaprag/main/assets/banner.png)
-> `snaprag` is not published to PyPI yet, so install it from source.
-> Until it is, anything under that name on PyPI is not this project.
 
 Local, CPU-only retrieval for RAG: `index()` your documents, then `retrieve()` the relevant chunks.
 Parsing uses [xberg](https://github.com/xberg-io/xberg), embeddings use fastembed and storage uses ChromaDB.
 The embedding model (`bge-small-en-v1.5`, for English) is installed by pip, so nothing is downloaded the first time you run it.
+
+## Install
+
+```powershell
+pip install snaprag
+```
+
+Requires Python 3.11 or later. Tested on Windows with Python 3.13.
 
 ## Install from source
 
