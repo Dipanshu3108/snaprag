@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "snaprag-model"  # not published to PyPI yet, so the name is not reserved
+version = "1.0.0"
+description = "Bundled bge-small-en-v1.5 (quantized ONNX) model files for snaprag."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["src/snaprag_model/MODEL_LICENSE.txt"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/snaprag_model"]
+# The model files are git-ignored, and hatchling skips ignored files unless listed here.
+artifacts = ["src/snaprag_model/files/*"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/snaprag_model", "fetch_model.py", "README.md"]
+artifacts = ["src/snaprag_model/files/*"]

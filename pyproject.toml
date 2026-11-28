@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "snaprag"  # not published to PyPI yet, so the name is not reserved
+version = "0.1.0"
+description = "Local, CPU-only RAG with two core calls: index() and retrieve()."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "snaprag-model==1.0.0",
+    # Upper bounds keep users on the minor versions this package was tested with.
+    "xberg>=1.5.4,<1.6",
+    "fastembed>=0.9.1,<0.10",
+    "chromadb>=1.5.9,<1.6",
+    "tokenizers>=0.23,<0.24",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/snaprag"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/snaprag", "tests", "examples", "README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
