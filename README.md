@@ -1,5 +1,5 @@
 # snaprag
-
+![snaprag](https://raw.githubusercontent.com/Dipanshu3108/snaprag/main/assets/banner.png)
 > `snaprag` is not published to PyPI yet, so install it from source.
 > Until it is, anything under that name on PyPI is not this project.
 
@@ -114,3 +114,8 @@ The functions `index`, `retrieve`, `list_files` and `delete` do the same using `
 The default database is `.snaprag/` in the **current working directory**, which is not necessarily your project root.
 Importing the package creates nothing, and only `index()` creates a database.
 Only one process should write to a database at a time.
+
+## License
+
+[MIT](https://github.com/Dipanshu3108/snaprag/blob/main/LICENSE). The bundled model files in `snaprag-model` have their own
+[MIT license](https://github.com/Dipanshu3108/snaprag/blob/main/model_package/src/snaprag_model/MODEL_LICENSE.txt).
